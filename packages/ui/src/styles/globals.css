@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+/*
+ * Storyforge design tokens, exposed as CSS custom properties.
+ * Values are kept in sync with @storyforge/tokens — see packages/tokens/src.
+ */
+@theme {
+  --color-ink-950: #0b0a08;
+  --color-ink-900: #17140f;
+  --color-ink-700: #3a3226;
+  --color-ink-500: #635640;
+  --color-ink-300: #a5967a;
+  --color-ink-100: #e8e0d1;
+  --color-ink-50: #f6f2ea;
+
+  --color-ember-700: #8a3210;
+  --color-ember-500: #c2481a;
+  --color-ember-300: #e0824f;
+
+  --color-brass-700: #7a6222;
+  --color-brass-500: #b28e34;
+  --color-brass-300: #d9bf72;
+
+  --color-parchment-700: #c9bc9c;
+  --color-parchment-500: #e6dcc4;
+  --color-parchment-300: #f4ecd9;
+
+  --font-display: 'Canela', 'Iowan Old Style', serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
